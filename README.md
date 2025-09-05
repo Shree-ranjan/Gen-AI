@@ -15,49 +15,49 @@ A comprehensive Generative AI toolkit supporting text, image, audio generation, 
 The home page provides an overview of all available features and quick access to different AI capabilities.
 
 **Live Demo**: [http://localhost:8501](http://localhost:8501) (when Streamlit is running)  
-![Home Dashboard](https://via.placeholder.com/800x400/2196F3/FFFFFF?text=GenAI+Home+Dashboard)  
+![Home Dashboard](images/ui/home_dashboard.png)  
 *Main dashboard showing project overview, features, and quick stats*
 
 ### 📝 Text Generation Interface
 Generate text using multiple AI providers with customizable parameters and templates.
 
 **Live Demo**: Navigate to "📝 Text Generation" in the sidebar  
-![Text Generation](https://via.placeholder.com/800x400/4CAF50/FFFFFF?text=Text+Generation+Interface)  
+![Text Generation](images/ui/text_generation.png)  
 *Text generation interface with provider selection and template options*
 
 ### 🎨 Image Generation Studio
 Create images using DALL-E, Stable Diffusion, and other AI models with prompt enhancement.
 
 **Live Demo**: Navigate to "🎨 Image Generation" in the sidebar  
-![Image Generation](https://via.placeholder.com/800x400/FF9800/FFFFFF?text=Image+Generation+Studio)  
+![Image Generation](images/ui/image_generation.png)  
 *Image generation interface with style controls and prompt enhancement*
 
 ### 💬 Chat Interface
 Interactive chat with AI assistants featuring session management and personality templates.
 
 **Live Demo**: Navigate to "💬 Chat Interface" in the sidebar  
-![Chat Interface](https://via.placeholder.com/800x400/9C27B0/FFFFFF?text=Chat+Interface)  
+![Chat Interface](images/ui/chat_interface.png)  
 *Chat interface with conversation history and model selection*
 
 ### 🔊 Audio Processing Tools
 Text-to-speech and speech-to-text capabilities with multiple voice options.
 
 **Live Demo**: Navigate to "🔊 Audio Processing" in the sidebar  
-![Audio Processing](https://via.placeholder.com/800x400/F44336/FFFFFF?text=Audio+Processing+Tools)  
+![Audio Processing](images/ui/audio_processing.png)  
 *Audio processing interface for TTS and STT operations*
 
 ### 🔧 Model Management Dashboard
 Monitor model performance, usage statistics, and system health.
 
 **Live Demo**: Navigate to "🔧 Model Management" in the sidebar  
-![Model Management](https://via.placeholder.com/800x400/607D8B/FFFFFF?text=Model+Management+Dashboard)  
+![Model Management](images/ui/model_management.png)  
 *Model management dashboard with performance metrics and statistics*
 
 ### 🌐 API Documentation
 Comprehensive API documentation with interactive testing capabilities.
 
 **Live Demo**: [http://localhost:8000/docs](http://localhost:8000/docs) (when API server is running)  
-![API Documentation](https://via.placeholder.com/800x400/795548/FFFFFF?text=API+Documentation)  
+![API Documentation](images/ui/api_docs.png)  
 *FastAPI auto-generated documentation interface*
 
 ## 🌟 Features

@@ -163,15 +163,9 @@ generated/
 results/
 plots/
 figures/
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.tiff
-*.svg
-*.pdf
-*.eps
+# Ignore image files except those in the images/ui/ directory for README screenshots
+images/*/
+!images/ui/
 
 # Audio files
 *.wav
